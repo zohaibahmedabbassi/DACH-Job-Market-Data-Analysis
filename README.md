@@ -61,7 +61,7 @@ Whitespaces in `job_via` were cleaned via **Power Query (`Trim`)**, and duplicat
 Built with **Power Query**, **Power Pivot**, and **DAX**:
 
 - **ETL (`Power Query`):** Split and unpivoted raw skill lists into a clean dimension table, trimmed and consolidated `job_via` hiring channels, and dropped redundant columns before loading directly to the Data Model.
-- **Star Schema (`Power Pivot`):** Follows Kimball naming conventions:
+- **Star Schema (`Power Pivot`):**
   - `fact_job_postings` (1 row per posting, keyed on `job_id`)
   - `dim_job_skills` (1 row per posting–skill pair, linked via `job_id`)
 - **Explicit DAX Measures:** `Job Count`, `Disclosed Salary Count`, `Median Salary (USD)`, `Median Salary by Skill` (bidirectional filtering via `CROSSFILTER`), `Skill Likelihood %`, `Remote Share %`, and `No-Degree Mention %`.
