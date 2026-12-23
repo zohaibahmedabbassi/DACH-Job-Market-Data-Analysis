@@ -36,7 +36,9 @@ An interactive **Excel Power Pivot** market study benchmarking **DACH** (Germany
 
 Filtered to `Business Analyst`, `Data Analyst`, and `Senior Data Analyst` (97 postings) via synced **Report Connections** slicers (`Country` + `Job Title`).
 
-![DACH Top Skills](./DACH%20Top%20Skills.png)
+![DACH Top Skills PivotTable & Slicers](./DACH%20Top%20Skills%20Pivot%20Table.png)
+
+![DACH Top Skills Chart](./DACH%20Top%20Skills%20Chart.png)
 
 ---
 
@@ -44,7 +46,11 @@ Filtered to `Business Analyst`, `Data Analyst`, and `Senior Data Analyst` (97 po
 
 Pairs **Median Salary by Skill** (calculated across the one-to-many relationship via DAX `CALCULATE` + `CROSSFILTER(..., Both)`) with **Skill Likelihood %** to separate baseline high-frequency tools from higher-paying niche skills.
 
-![DACH Skill Pay vs Demand](./DACH%20Skill%20Pay%20vs%20Demand.png)
+*Note: Top-paying specialized tools reflect small posting counts (`Looker` = ~10, `Go` = ~9, `AWS` = ~8 of 97 analyst postings).*
+
+![DACH Skill Pay vs Demand PivotTable & Slicers](./DACH%20Skill%20Pay%20vs%20Demand%20Pivot%20Table.png)
+
+![DACH Skill Pay vs Demand Chart](./DACH%20Skill%20Pay%20vs%20Demand%20Chart.png)
 
 ---
 
@@ -52,7 +58,9 @@ Pairs **Median Salary by Skill** (calculated across the one-to-many relationship
 
 Whitespaces in `job_via` were cleaned via **Power Query (`Trim`)**, and duplicate variants (`Elite Job` / `The Elite Job`) were merged into `The Elite Job` (6 postings).
 
-![DACH Remote & Hiring Channels](./DACH%20Remote%20%26%20Hiring%20Channels.png)
+![DACH Remote & Hiring Channels PivotTables & Slicers](./DACH%20Remote%20%26%20Hiring%20Channels%20Pivot%20Table.png)
+
+![DACH Remote & Hiring Channels Chart](./DACH%20Remote%20%26%20Hiring%20Channels%20Chart.png)
 
 ---
 
